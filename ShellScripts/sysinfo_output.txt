@@ -1,0 +1,24 @@
+========================================
+       SYSTEM INFORMATION REPORT
+========================================
+Name: Chitra Singh
+Roll Number: 2601630005
+Date: Fri Dec  4 16:54:27 UTC 2026
+
+----------- CPU INFORMATION -----------
+CPU(s):                                  12
+Model name:                              AMD Ryzen 7 7445HS w/ Radeon 740M Graphics
+
+----------- MEMORY INFORMATION --------
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       608Mi       6.6Gi       3.6Mi       324Mi       6.8Gi
+
+----------- TOP 3 CPU PROCESSES --------
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24744 15132 ?        Ss   15:08   0:03 /usr/lib/systemd/systemd --system --deserialize=18
+root       10000  0.0  0.0   3200  1256 ?        S    15:45   0:00 /init
+demo       10001  0.0  0.0   7888  6612 pts/2    Ss   15:45   0:00 -bash
+
+========================================
+Report generated successfully.
+========================================
